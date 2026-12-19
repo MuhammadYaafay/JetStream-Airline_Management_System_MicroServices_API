@@ -45,7 +45,7 @@ Handles booking-related operations including:
 
 1. **Clone the repository**
    ```bash
-   git clone [repository-url]
+   git clone https://github.com/MuhammadYaafay/JetStream-Airline_Management_System_MicroServices_API.git
    cd JetStream-AirlineSystem_MicroServices_API_Nodejs
    ```
 
@@ -151,7 +151,7 @@ JWT_SECRET=your_jwt_secret
 
 ## 📄 License
 
-This project is licensed under the ISC License - see the [LICENSE](LICENSE) file for details.
+Released under the ISC License.
 
 ## 🙏 Acknowledgments
 
